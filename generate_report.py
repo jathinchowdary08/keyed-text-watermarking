@@ -15,7 +15,7 @@ from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import CondPageBreak, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 from detector import tokens, word_color
 from watermarker import SYNONYMS
 
@@ -137,7 +137,7 @@ def style(name, size, leading, font=None, before=0, after=6, keep=0, align=0):
 
 ST_TITLE = style('title', 16, 20, BOLD, after=4, align=TA_CENTER)
 ST_SUB = style('sub', 11, 14, after=2, align=TA_CENTER)
-ST_H = style('h', 12, 15, BOLD, before=10, after=4, keep=1)
+ST_H = style('h', 12, 15, BOLD, before=10, after=4)
 ST_B = style('b', 11, 14, after=6)
 ST_SMALL = style('s', 10, 12.5, after=6)
 ST_CELL = style('c', 10, 12, after=0)
@@ -145,7 +145,8 @@ ST_CELLB = style('cb', 10, 12, BOLD, after=0)
 
 story = []
 def P(text, st=ST_B): return Paragraph(text, st)
-def h(text): story.append(P(text, ST_H))
+def h(text):  # start a new page only if fewer than ~5 lines remain, so long paragraphs can flow across pages
+    story.append(CondPageBreak(75)); story.append(P(text, ST_H))
 def b(text): story.append(P(text, ST_B))
 def small(text): story.append(P(text, ST_SMALL))
 def esc(x): return html.escape(str(x), quote=False)
@@ -165,9 +166,20 @@ def table(rows, widths, bold_first_col=False):
 today = datetime.date.today()
 story.append(P('Keyed Text Watermarking: Detection, Evaluation, and Threat Model', ST_TITLE))
 story.append(P('Milestone 1 Report', ST_SUB))
-team_line = ', '.join(esc(m['name']) for m in MEMBERS) if MEMBERS else '[Team member names: fill in team.json]'
-story.append(P((esc(TEAM['team_name'].strip()) + ': ' if str(TEAM.get('team_name', '')).strip() else 'Team: ') + team_line, ST_SUB))
 if TEAM.get('course'): story.append(P(esc(TEAM['course']), ST_SUB))
+if str(TEAM.get('team_name', '')).strip(): story.append(P(esc(TEAM['team_name'].strip()), ST_SUB))
+ID_LABEL = str(TEAM.get('id_label', 'ID')).strip() or 'ID'
+if MEMBERS and any(str(m.get('student_id', '')).strip() or str(m.get('email', '')).strip() for m in MEMBERS):
+    story.append(Spacer(1, 4))
+    for m in MEMBERS:  # one line per member: name, student ID, email
+        parts = [esc(m['name'])]
+        if str(m.get('student_id', '')).strip(): parts.append(f"{esc(ID_LABEL)} {esc(str(m['student_id']).strip())}")
+        if str(m.get('email', '')).strip(): parts.append(esc(str(m['email']).strip()))
+        story.append(P(', '.join(parts), ST_SUB))
+    story.append(Spacer(1, 4))
+else:
+    team_line = ', '.join(esc(m['name']) for m in MEMBERS) if MEMBERS else '[Team member names: fill in team.json]'
+    story.append(P('Team: ' + team_line, ST_SUB))
 if TEAM.get('repository_url'): story.append(P('Repository: ' + esc(TEAM['repository_url']), ST_SUB))
 story.append(P(f'{today:%B} {today.day}, {today.year}', ST_SUB))
 story.append(Spacer(1, 10))

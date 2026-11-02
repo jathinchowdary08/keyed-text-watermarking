@@ -2,6 +2,17 @@
 
 Milestone 1 of the Keyed Text Watermarking project: the detector, the calibration and evaluation experiments, the blind quality review, and the threat model. The Milestone 2 service and attacks are not part of this milestone. The key in `secrets/key.hex` is an experiment-only demonstration key, never a production secret. All results in `results/` are measured outputs.
 
+## Team
+
+Course: Data Security and Privacy
+
+| Name | KSU ID | KSU email |
+|---|---|---|
+| Jathin Chava | 811355550 | jchava1@kent.edu |
+| Chandana Reddy Yeduri | 811350129 | cyeduri@kent.edu |
+| Harshitha Sadineni | 811317183 | hsadinen@kent.edu |
+| Vijaya Durga Kilaru | 811373345 | vkilaru@kent.edu |
+
 ## Repository contents
 
 - `detector.py`: Unicode normalization and tokenization, HMAC colours, per-occurrence scoring, strict `>` threshold, and an explicit error for input with no words.
@@ -64,10 +75,10 @@ Each member's work and the commits that contain it. The same details are in `tea
 
 | Team member (full name) | Work completed | Commit link(s) |
 |---|---|---|
-| [Member 1] | [Tasks, files reviewed or changed] | [Commit URL] |
-| [Member 2] | [Tasks, files reviewed or changed] | [Commit URL] |
-| [Member 3] | [Tasks, files reviewed or changed] | [Commit URL] |
-| [Member 4] | [Tasks, files reviewed or changed] | [Commit URL] |
+| Jathin Chava | Set up the private repository and added the initial project code, data and results; coordinated the blind review; wrote the analysis of the quality-review results in Section 10 of the report; updated the README, the report title page and the contribution statement. | [1e4c80a](https://github.com/jathinchowdary08/keyed-text-watermarking/commit/1e4c80a), [10ee5fe](https://github.com/jathinchowdary08/keyed-text-watermarking/commit/10ee5fe) |
+| Chandana Reddy Yeduri | Performed the blind quality review of all 15 edited passages (meaning and readability) and committed the review form. | [54f5ef1](https://github.com/jathinchowdary08/keyed-text-watermarking/commit/54f5ef1) |
+| Harshitha Sadineni | Checked that the project runs from a fresh clone (tests, validator, report generation), finalized the blind-review results, and added tokenizer tests for apostrophes, zero-width characters and the exact threshold. | [4d355d5](https://github.com/jathinchowdary08/keyed-text-watermarking/commit/4d355d5), [87618c3](https://github.com/jathinchowdary08/keyed-text-watermarking/commit/87618c3) |
+| Vijaya Durga Kilaru | Rewrote Section 13 of the report (design questions: key distribution, context dependence and digital signatures) and regenerated the report. | [954c1bf](https://github.com/jathinchowdary08/keyed-text-watermarking/commit/954c1bf) |
 
 ## Reproducing from a fresh clone
 

@@ -35,4 +35,10 @@ assert all((ROOT/'results/edited_texts'/f"{row['id']}_edited.txt").is_file() for
 assert all((ROOT/'results_initial_v1').exists() for row in wm)
 print('PASS: 315 unique passages, group counts, word lengths, source split, 5 prespecified cases, key, settings, all scores, 15 watermark attempts and archived v1.')
 if R['usable_watermark_success_rate'] is None:print('PENDING (must be completed by teammate): blind meaning/readability checks for all 15 edited passages, then update report.')
-print('REMINDER: before submitting, complete team.json and the README contribution table with commit links.')
+team=json.loads((ROOT/'team.json').read_text(encoding='utf-8-sig')) if (ROOT/'team.json').exists() else {}
+members=[m for m in team.get('members',[]) if str(m.get('name','')).strip()]
+readme=(ROOT/'README.md').read_text(encoding='utf-8')
+complete=bool(members) and all(str(m.get('work','')).strip() and any(str(l).strip() for l in m.get('commit_links',[])) for m in members)
+complete=complete and not any(p in readme for p in ('[Member','COMMIT-LINK','[Commit URL]'))
+print(f'Contribution statement complete for {len(members)} members (team.json and README).' if complete
+      else 'REMINDER: complete team.json and the README contribution table (work and commit links for every member).')

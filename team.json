@@ -1,27 +1,46 @@
 {
-  "course": "",
+  "course": "Data Security and Privacy",
   "team_name": "",
-  "repository_url": "",
+  "id_label": "KSU ID",
+  "repository_url": "https://github.com/jathinchowdary08/keyed-text-watermarking",
   "members": [
     {
       "name": "Jathin Chava",
-      "work": "",
-      "commit_links": []
-    },
-    {
-      "name": "Harshitha Sadineni",
-      "work": "",
-      "commit_links": []
+      "student_id": "811355550",
+      "email": "jchava1@kent.edu",
+      "work": "Set up the private repository and added the initial project code, data and results; coordinated the blind review; wrote the analysis of the quality-review results in Section 10 of the report; updated the README, the report title page and the contribution statement.",
+      "commit_links": [
+        "https://github.com/jathinchowdary08/keyed-text-watermarking/commit/1e4c80a",
+        "https://github.com/jathinchowdary08/keyed-text-watermarking/commit/10ee5fe"
+      ]
     },
     {
       "name": "Chandana Reddy Yeduri",
-      "work": "",
-      "commit_links": []
+      "student_id": "811350129",
+      "email": "cyeduri@kent.edu",
+      "work": "Performed the blind quality review of all 15 edited passages (meaning and readability) and committed the review form.",
+      "commit_links": [
+        "https://github.com/jathinchowdary08/keyed-text-watermarking/commit/54f5ef1"
+      ]
+    },
+    {
+      "name": "Harshitha Sadineni",
+      "student_id": "811317183",
+      "email": "hsadinen@kent.edu",
+      "work": "Checked that the project runs from a fresh clone (tests, validator, report generation), finalized the blind-review results, and added tokenizer tests for apostrophes, zero-width characters and the exact threshold.",
+      "commit_links": [
+        "https://github.com/jathinchowdary08/keyed-text-watermarking/commit/4d355d5",
+        "https://github.com/jathinchowdary08/keyed-text-watermarking/commit/87618c3"
+      ]
     },
     {
       "name": "Vijaya Durga Kilaru",
-      "work": "",
-      "commit_links": []
+      "student_id": "811373345",
+      "email": "vkilaru@kent.edu",
+      "work": "Rewrote Section 13 of the report (design questions: key distribution, context dependence and digital signatures) and regenerated the report.",
+      "commit_links": [
+        "https://github.com/jathinchowdary08/keyed-text-watermarking/commit/954c1bf"
+      ]
     }
   ]
 }
