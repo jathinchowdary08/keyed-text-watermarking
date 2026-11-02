@@ -40,9 +40,9 @@
   "watermark_evaluation_attempts": 10,
   "watermark_detection_rate": 0.2,
   "watermark_evaluation_target_reached": 1,
-  "usable_watermark_success_rate": null,
-  "usable_watermark_note": "Not measurable until an independent teammate completes blind review of all 10 evaluation outputs; do not call PENDING failures.",
-  "quality_review_completed": 0,
+  "usable_watermark_success_rate": 0.1,
+  "usable_watermark_note": "Based on completed independent blinded review; see VERIFIED_quality_results.csv",
+  "quality_review_completed": 15,
   "quality_review_required": 15,
   "evaluation_run_note": "Post-evaluation correction: prior version edited an already-over-target passage E032. Original results retained in results_initial_v1. v2 changes only early stopping; scores/counts reported for v2 and are not new holdout estimates.",
   "by_length": [
@@ -85,5 +85,8 @@
     "distinct_words": 1,
     "green_fraction": 1.0,
     "flagged": true
-  }
+  },
+  "usable_watermark_eval_successes": 1,
+  "usable_watermark_eval_tested": 10,
+  "quality_eval_usable_count": 6
 }

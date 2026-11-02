@@ -1,0 +1,16 @@
+id,split,reviewer_initials,meaning_preserved,readable,usable,flagged,changed_words
+C003,calibration,CRY,no,yes,False,False,2
+C012,calibration,CRY,no,yes,False,False,1
+C043,calibration,CRY,yes,yes,True,True,0
+C068,calibration,CRY,yes,yes,True,False,0
+C142,calibration,CRY,yes,yes,True,False,0
+E002,evaluation,CRY,no,no,False,False,5
+E009,evaluation,CRY,yes,yes,True,False,0
+E032,evaluation,CRY,yes,yes,True,True,0
+E037,evaluation,CRY,yes,yes,True,False,0
+E038,evaluation,CRY,yes,yes,True,False,1
+E040,evaluation,CRY,no,no,False,True,2
+E085,evaluation,CRY,yes,yes,True,False,2
+E089,evaluation,CRY,yes,yes,True,False,0
+E098,evaluation,CRY,yes,no,False,False,2
+E142,evaluation,CRY,no,no,False,False,3
