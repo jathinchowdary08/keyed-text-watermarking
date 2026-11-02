@@ -1,0 +1,5 @@
+# Keep LF line endings on every operating system. results/fixed_settings.json locks the
+# SHA-256 fingerprint of data/passages.jsonl; if Git converted that file to CRLF on a
+# Windows checkout, validate_submission.py and run_experiment.py would report a changed corpus.
+* text=auto eol=lf
+*.pdf binary

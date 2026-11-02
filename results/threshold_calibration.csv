@@ -1,0 +1,4 @@
+candidate_threshold,unmarked_flagged,unmarked_total,watermark_unflagged,watermark_attempts
+0.55,133,150,1,5
+0.6,95,150,3,5
+0.65,56,150,4,5

@@ -1,0 +1,11 @@
+{
+  "selected_ids": [
+    "E032",
+    "E037",
+    "E038",
+    "E040",
+    "E089"
+  ],
+  "selection_method": "Uniform random 5-of-10 with independent seed 4315; before any scoring",
+  "selection_status": "fixed_before_detector_scores"
+}

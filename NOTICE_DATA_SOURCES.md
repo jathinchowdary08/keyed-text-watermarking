@@ -1,0 +1,10 @@
+# Reusable data sources and methodology
+
+1. The Go Project, **The Go Programming Language Specification**, current installed Go specification (`/usr/local/go/doc/go_spec.html`), https://go.dev/ref/spec. Go documentation distributed with Go under its BSD-3-Clause license: https://go.dev/LICENSE. Used for calibration-only technical prose passages; quote excerpts are included in `data/passages.jsonl`. Not a representative sample of contemporary creative prose.
+2. Isaac Newton, **Opticks: Or, A Treatise of the Reflections, Refractions, Inflections and Colours of Light**, fourth edition, 1730. Public-domain historical text embedded in Go toolchain data (`/usr/local/go/src/testdata/Isaac.Newton-Opticks.txt`), also traceable to Project Gutenberg ebook #33504 https://www.gutenberg.org/ebooks/33504 . Used for evaluation-only passages. Gutenberg's trademark and distribution conditions may apply if distributing a Gutenberg-branded copy; here the source is cited and only excerpts are reproduced.
+
+**Caveat:** Although the source documents are reusable, they are not a balanced sample of modern student essays. There are only two source documents. Within-source passages share language, subject, and repeated words; the independence assumption behind 3/n is therefore inapplicable without qualification.
+
+All 315 source excerpts have unique IDs and distinct raw text; they were obtained from non-overlapping positions in the corresponding source. The automated extractor split or joined prose around sentence boundaries to meet length targets. This can create minor awkward fragments; the original extracted text is preserved unchanged.
+
+**Reading:** John Kirchenbauer, Jonas Geiping, Yuxin Wen, Jonathan Katz, Ian Miers, and Tom Goldstein. 2023. *A Watermark for Large Language Models*. ICML, PMLR 202:17061–17084. https://proceedings.mlr.press/v202/kirchenbauer23a.html . Their generation-time, context-dependent token preference should not be confused with this assignment's static word-color substitution procedure.

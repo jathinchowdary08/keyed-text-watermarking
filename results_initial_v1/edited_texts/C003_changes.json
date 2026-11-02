@@ -1,0 +1,14 @@
+[
+  {
+    "from": "other",
+    "to": "additional",
+    "word_occurrences_edited": 1,
+    "score_after": 0.528169014084507
+  },
+  {
+    "from": "number",
+    "to": "quantity",
+    "word_occurrences_edited": 1,
+    "score_after": 0.5352112676056338
+  }
+]

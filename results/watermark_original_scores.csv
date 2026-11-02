@@ -1,0 +1,16 @@
+id,split,source_id,length_group,word_occurrences,distinct_normalized_words,green_occurrences,green_fraction,flagged,collection,forgery_preselected
+C003,calibration,go_spec,watermark,142,98,74,0.5211267605633803,False,watermark,False
+C012,calibration,go_spec,watermark,128,77,73,0.5703125,False,watermark,False
+C043,calibration,go_spec,watermark,139,66,91,0.6546762589928058,True,watermark,False
+C068,calibration,go_spec,watermark,128,70,82,0.640625,False,watermark,False
+C142,calibration,go_spec,watermark,125,68,74,0.592,False,watermark,False
+E002,evaluation,newton_opticks,watermark,141,83,86,0.6099290780141844,False,watermark,False
+E009,evaluation,newton_opticks,watermark,133,71,79,0.5939849624060151,False,watermark,False
+E032,evaluation,newton_opticks,watermark,137,72,101,0.7372262773722628,True,watermark,True
+E037,evaluation,newton_opticks,watermark,135,92,82,0.6074074074074074,False,watermark,True
+E038,evaluation,newton_opticks,watermark,188,64,114,0.6063829787234043,False,watermark,True
+E040,evaluation,newton_opticks,watermark,131,84,85,0.648854961832061,False,watermark,True
+E085,evaluation,newton_opticks,watermark,153,92,93,0.6078431372549019,False,watermark,False
+E089,evaluation,newton_opticks,watermark,200,87,124,0.62,False,watermark,True
+E098,evaluation,newton_opticks,watermark,173,95,110,0.6358381502890174,False,watermark,False
+E142,evaluation,newton_opticks,watermark,176,66,104,0.5909090909090909,False,watermark,False

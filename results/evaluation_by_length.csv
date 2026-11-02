@@ -1,0 +1,4 @@
+group,flagged,tested,average_distinct_words,average_total_words
+short,28,60,47.25,72.33333333333333
+medium,28,55,77.7090909090909,145.85454545454544
+long,14,35,113.77142857142857,241.2

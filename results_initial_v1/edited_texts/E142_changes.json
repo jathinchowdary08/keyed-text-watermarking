@@ -1,0 +1,14 @@
+[
+  {
+    "from": "difference",
+    "to": "distinction",
+    "word_occurrences_edited": 2,
+    "score_after": 0.6022727272727273
+  },
+  {
+    "from": "therefore",
+    "to": "thus",
+    "word_occurrences_edited": 1,
+    "score_after": 0.6079545454545454
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "from": "therefore",
+    "to": "hence",
+    "word_occurrences_edited": 1,
+    "score_after": 0.6564885496183206
+  },
+  {
+    "from": "more",
+    "to": "additional",
+    "word_occurrences_edited": 1,
+    "score_after": 0.6641221374045801
+  }
+]

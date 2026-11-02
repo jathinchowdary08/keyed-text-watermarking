@@ -1,0 +1,18 @@
+{
+  "version": "m1_final_v1",
+  "key_sha256": "11443897beb5e5e6bc79512fb87c657c2567f15e5db1ad3dde09851d05d235de",
+  "dataset_sha256": "86941954d14402dd511326b714277e2556f4a37df3f70db70b5742adee6fbf45",
+  "normalization": "NFKC+casefold Unicode words/digits, punctuation split, apostrophe internal, underscore splits",
+  "threshold": 0.65,
+  "target": 0.7,
+  "stop_after_edit_types": 150,
+  "stop_after_seconds": 900,
+  "forgery_selected_ids": [
+    "E032",
+    "E037",
+    "E038",
+    "E040",
+    "E089"
+  ],
+  "selection_rule": "fewest calibration unmarked flags, then fewest calibration watermark misses, then highest threshold"
+}

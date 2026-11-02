@@ -1,0 +1,14 @@
+[
+  {
+    "from": "other",
+    "to": "additional",
+    "word_occurrences_edited": 4,
+    "score_after": 0.6382978723404256
+  },
+  {
+    "from": "find",
+    "to": "discover",
+    "word_occurrences_edited": 1,
+    "score_after": 0.6453900709219859
+  }
+]

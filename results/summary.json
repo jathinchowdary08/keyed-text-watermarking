@@ -1,0 +1,89 @@
+{
+  "dataset": {
+    "all": 315,
+    "unmarked_calibration": 150,
+    "unmarked_evaluation": 150,
+    "watermark_calibration": 5,
+    "watermark_evaluation": 10,
+    "distinct_source_documents": 2,
+    "source_split": "Go Specification only calibration; Newton Opticks only evaluation"
+  },
+  "threshold": 0.65,
+  "target": 0.7,
+  "calibration_candidates": [
+    {
+      "candidate_threshold": 0.55,
+      "unmarked_flagged": 133,
+      "unmarked_total": 150,
+      "watermark_unflagged": 1,
+      "watermark_attempts": 5
+    },
+    {
+      "candidate_threshold": 0.6,
+      "unmarked_flagged": 95,
+      "unmarked_total": 150,
+      "watermark_unflagged": 3,
+      "watermark_attempts": 5
+    },
+    {
+      "candidate_threshold": 0.65,
+      "unmarked_flagged": 56,
+      "unmarked_total": 150,
+      "watermark_unflagged": 4,
+      "watermark_attempts": 5
+    }
+  ],
+  "unmarked_evaluation_flagged": 70,
+  "unmarked_evaluation_tested": 150,
+  "false_positive_rate": 0.4666666666666667,
+  "watermark_evaluation_flagged": 2,
+  "watermark_evaluation_attempts": 10,
+  "watermark_detection_rate": 0.2,
+  "watermark_evaluation_target_reached": 1,
+  "usable_watermark_success_rate": null,
+  "usable_watermark_note": "Not measurable until an independent teammate completes blind review of all 10 evaluation outputs; do not call PENDING failures.",
+  "quality_review_completed": 0,
+  "quality_review_required": 15,
+  "evaluation_run_note": "Post-evaluation correction: prior version edited an already-over-target passage E032. Original results retained in results_initial_v1. v2 changes only early stopping; scores/counts reported for v2 and are not new holdout estimates.",
+  "by_length": [
+    {
+      "group": "short",
+      "flagged": 28,
+      "tested": 60,
+      "average_distinct_words": 47.25,
+      "average_total_words": 72.33333333333333
+    },
+    {
+      "group": "medium",
+      "flagged": 28,
+      "tested": 55,
+      "average_distinct_words": 77.7090909090909,
+      "average_total_words": 145.85454545454544
+    },
+    {
+      "group": "long",
+      "flagged": 14,
+      "tested": 35,
+      "average_distinct_words": 113.77142857142857,
+      "average_total_words": 241.2
+    }
+  ],
+  "zero_error_approx_95_upper_bound": 0.02,
+  "annual_volume_assumed": 10000,
+  "annual_false_flags_point_estimate": 4666.666666666667,
+  "key_sha256": "11443897beb5e5e6bc79512fb87c657c2567f15e5db1ad3dde09851d05d235de",
+  "forgery_preselected_ids": [
+    "E032",
+    "E037",
+    "E038",
+    "E040",
+    "E089"
+  ],
+  "repetition_demo": {
+    "repeated_word": "light",
+    "occurrences": 1000,
+    "distinct_words": 1,
+    "green_fraction": 1.0,
+    "flagged": true
+  }
+}

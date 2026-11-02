@@ -1,0 +1,16 @@
+id,split,source_id,before_score,after_score,before_flag,after_flag,target_reached,stop_reason,changed_words,replacement_occurrences,edit_types,automated_seconds,meaning_preserved,readable,reviewer_id,manual_edit_minutes,quality_usable
+C003,calibration,go_spec,0.5211267605633803,0.5352112676056338,False,False,False,no_more_eligible_substitutions,2,2,2,0.0015605689999347305,PENDING,PENDING,,0,PENDING
+C012,calibration,go_spec,0.5703125,0.578125,True,True,False,no_more_eligible_substitutions,1,1,1,0.0008924530000058439,PENDING,PENDING,,0,PENDING
+C043,calibration,go_spec,0.6546762589928058,0.6546762589928058,True,True,False,no_more_eligible_substitutions,0,0,0,0.0005638390000513027,PENDING,PENDING,,0,PENDING
+C068,calibration,go_spec,0.640625,0.640625,True,True,False,no_more_eligible_substitutions,0,0,0,0.0005546950000052675,PENDING,PENDING,,0,PENDING
+C142,calibration,go_spec,0.592,0.592,True,True,False,no_more_eligible_substitutions,0,0,0,0.0004944339999610747,PENDING,PENDING,,0,PENDING
+E002,evaluation,newton_opticks,0.6099290780141844,0.6453900709219859,False,False,False,no_more_eligible_substitutions,5,5,2,0.001483403000065664,PENDING,PENDING,,0,PENDING
+E009,evaluation,newton_opticks,0.5939849624060151,0.5939849624060151,False,False,False,no_more_eligible_substitutions,0,0,0,0.0005452899999909278,PENDING,PENDING,,0,PENDING
+E032,evaluation,newton_opticks,0.7372262773722628,0.7372262773722628,True,True,True,target,0,0,0,0.00047976200005450664,PENDING,PENDING,,0,PENDING
+E037,evaluation,newton_opticks,0.6074074074074074,0.6074074074074074,False,False,False,no_more_eligible_substitutions,0,0,0,0.0006394529999624865,PENDING,PENDING,,0,PENDING
+E038,evaluation,newton_opticks,0.6063829787234043,0.6117021276595744,False,False,False,no_more_eligible_substitutions,1,1,1,0.0011337759999605623,PENDING,PENDING,,0,PENDING
+E040,evaluation,newton_opticks,0.648854961832061,0.6641221374045801,False,True,False,no_more_eligible_substitutions,2,2,2,0.0014733870000327443,PENDING,PENDING,,0,PENDING
+E085,evaluation,newton_opticks,0.6078431372549019,0.6209150326797386,False,False,False,no_more_eligible_substitutions,2,2,1,0.0013454450000836005,PENDING,PENDING,,0,PENDING
+E089,evaluation,newton_opticks,0.62,0.62,False,False,False,no_more_eligible_substitutions,0,0,0,0.00085901299996749,PENDING,PENDING,,0,PENDING
+E098,evaluation,newton_opticks,0.6358381502890174,0.6473988439306358,False,False,False,no_more_eligible_substitutions,2,2,2,0.0015150899999980538,PENDING,PENDING,,0,PENDING
+E142,evaluation,newton_opticks,0.5909090909090909,0.6079545454545454,False,False,False,no_more_eligible_substitutions,3,3,2,0.0014040639999848281,PENDING,PENDING,,0,PENDING

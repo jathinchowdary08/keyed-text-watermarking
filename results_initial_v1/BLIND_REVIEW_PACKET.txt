@@ -1,0 +1,139 @@
+BLIND QUALITY REVIEW: compare original and edited; say YES/NO for both meaning and readability.
+DO NOT consult watermark scores, target, decisions, or edit logs until answers have been saved.
+Return BLIND_REVIEW_FORM.csv to the team. The reviewer must not have edited the passage.
+
+=================================================================
+PASSAGE C003
+
+ORIGINAL:
+A byte order mark may be disallowed anywhere else in the source. In The Unicode Standard 8.0 , Section 4.5 "General Category" defines a set of character categories. Go treats all characters in any of the Letter categories Lu, Ll, Lt, Lm, or Lo as Unicode letters, and those in the Number category Nd as Unicode digits. A comment cannot start inside a rune or string literal , or inside a comment. A general comment containing no newlines acts like a space. Any other comment acts like a newline. Tokens form the vocabulary of the Go language. There are four classes: identifiers , keywords , operators and punctuation , and literals . White space , formed from spaces (U+0020), horizontal tabs (U+0009), carriage returns (U+000D), and newlines (U+000A), is ignored except as it separates tokens that would otherwise combine into a single token.
+
+EDITED:
+A byte order mark may be disallowed anywhere else in the source. In The Unicode Standard 8.0 , Section 4.5 "General Category" defines a set of character categories. Go treats all characters in any of the Letter categories Lu, Ll, Lt, Lm, or Lo as Unicode letters, and those in the Quantity category Nd as Unicode digits. A comment cannot start inside a rune or string literal , or inside a comment. A general comment containing no newlines acts like a space. Any additional comment acts like a newline. Tokens form the vocabulary of the Go language. There are four classes: identifiers , keywords , operators and punctuation , and literals . White space , formed from spaces (U+0020), horizontal tabs (U+0009), carriage returns (U+000D), and newlines (U+000A), is ignored except as it separates tokens that would otherwise combine into a single token.
+
+=================================================================
+PASSAGE C012
+
+ORIGINAL:
+Interpreted string literals are character sequences between double quotes, as in "bar" . Within the quotes, any character may appear except newline and unescaped double quote. The text between the quotes forms the value of the literal, with backslash escapes interpreted as they are in rune literals (except that \' is illegal and \" is legal), with the same restrictions. The three-digit octal ( \ nnn ) and two-digit hexadecimal ( \x nn ) escapes represent individual bytes of the resulting string; all other escapes represent the (possibly multi-byte) UTF-8 encoding of individual characters . Thus inside a string literal \377 and \xFF represent a single byte of value 0xFF =255, while ÿ , \u00FF , \U000000FF and \xc3\xbf represent the two bytes 0xc3 0xbf of the UTF-8 encoding of character U+00FF.
+
+EDITED:
+Interpreted string literals are character sequences between double quotes, as in "bar" . Within the quotes, any character may appear except newline and unescaped double quote. The text between the quotes forms the value of the literal, with backslash escapes interpreted as they are in rune literals (except that \' is illegal and \" is legal), with the same restrictions. The three-digit octal ( \ nnn ) and two-digit hexadecimal ( \x nn ) escapes represent individual bytes of the resulting string; all additional escapes represent the (possibly multi-byte) UTF-8 encoding of individual characters . Thus inside a string literal \377 and \xFF represent a single byte of value 0xFF =255, while ÿ , \u00FF , \U000000FF and \xc3\xbf represent the two bytes 0xc3 0xbf of the UTF-8 encoding of character U+00FF.
+
+=================================================================
+PASSAGE C043
+
+ORIGINAL:
+In the package block, the identifier init may only be used for init function declarations, and like the blank identifier it does not introduce a new binding. The scope of a declared identifier is the extent of source text in which the identifier denotes the specified constant, type, variable, function, label, or package. An identifier declared in a block may be redeclared in an inner block. While the identifier of the inner declaration is in scope, it denotes the entity declared by the inner declaration. The package clause is not a declaration; the package name does not appear in any scope. Its purpose is to identify the files belonging to the same package and to specify the default package name for import declarations. Labels are declared by labeled statements and are used in the "break" , "continue" , and "goto" statements.
+
+EDITED:
+In the package block, the identifier init may only be used for init function declarations, and like the blank identifier it does not introduce a new binding. The scope of a declared identifier is the extent of source text in which the identifier denotes the specified constant, type, variable, function, label, or package. An identifier declared in a block may be redeclared in an inner block. While the identifier of the inner declaration is in scope, it denotes the entity declared by the inner declaration. The package clause is not a declaration; the package name does not appear in any scope. Its purpose is to identify the files belonging to the same package and to specify the default package name for import declarations. Labels are declared by labeled statements and are used in the "break" , "continue" , and "goto" statements.
+
+=================================================================
+PASSAGE C068
+
+ORIGINAL:
+The value of ok is true if the key x is present in the map, and false otherwise. Assigning to an element of a nil map causes a run-time panic . Slice expressions construct a substring or slice from a string, array, pointer to array, or slice. There are two variants: a simple form that specifies a low and high bound, and a full form that also specifies a bound on the capacity. constructs a substring or slice. The core type of a must be a string, array, pointer to array, slice, or a bytestring . The indices low and high select which elements of operand a appear in the result. The result has indices starting at 0 and length equal to high - low . After slicing the array a
+
+EDITED:
+The value of ok is true if the key x is present in the map, and false otherwise. Assigning to an element of a nil map causes a run-time panic . Slice expressions construct a substring or slice from a string, array, pointer to array, or slice. There are two variants: a simple form that specifies a low and high bound, and a full form that also specifies a bound on the capacity. constructs a substring or slice. The core type of a must be a string, array, pointer to array, slice, or a bytestring . The indices low and high select which elements of operand a appear in the result. The result has indices starting at 0 and length equal to high - low . After slicing the array a
+
+=================================================================
+PASSAGE C142
+
+ORIGINAL:
+The memory is initialized as described in the section on initial values . Each of the size arguments n and m must be of integer type , have a type set containing only integer types, or be an untyped constant . A constant size argument must be non-negative and representable by a value of type int ; if it is an untyped constant it is given type int . If both n and m are provided and are constant, then n must be no larger than m . For slices and channels, if n is negative or larger than m at run time, a run-time panic occurs. Calling make with a map type and size hint n will create a map with initial space to hold n map elements.
+
+EDITED:
+The memory is initialized as described in the section on initial values . Each of the size arguments n and m must be of integer type , have a type set containing only integer types, or be an untyped constant . A constant size argument must be non-negative and representable by a value of type int ; if it is an untyped constant it is given type int . If both n and m are provided and are constant, then n must be no larger than m . For slices and channels, if n is negative or larger than m at run time, a run-time panic occurs. Calling make with a map type and size hint n will create a map with initial space to hold n map elements.
+
+=================================================================
+PASSAGE E002
+
+ORIGINAL:
+11. Let that Ray in going out of the Glass be incident upon N, and then find the second refracted Ray N_q_ by the Proportion of the Sines 11 to 17. And after the same manner may the Refraction be found when the Lens is convex on one side and plane or concave on the other, or concave on both sides. _Homogeneal Rays which flow from several Points of any Object, and fall perpendicularly or almost perpendicularly on any reflecting or refracting Plane or spherical Surface, shall afterwards diverge from so many other Points, or be parallel to so many other Lines, or converge to so many other Points, either accurately or without any sensible Error. And the same thing will happen, if the Rays be reflected or refracted successively by two or three or more Plane or Spherical Surfaces._
+
+EDITED:
+11. Let that Ray in going out of the Glass be incident upon N, and then discover the second refracted Ray N_q_ by the Proportion of the Sines 11 to 17. And after the same manner may the Refraction be found when the Lens is convex on one side and plane or concave on the additional, or concave on both sides. _Homogeneal Rays which flow from several Points of any Object, and fall perpendicularly or almost perpendicularly on any reflecting or refracting Plane or spherical Surface, shall afterwards diverge from so many additional Points, or be parallel to so many additional Lines, or converge to so many additional Points, either accurately or without any sensible Error. And the same thing will happen, if the Rays be reflected or refracted successively by two or three or more Plane or Spherical Surfaces._
+
+=================================================================
+PASSAGE E009
+
+ORIGINAL:
+_Wherever the Rays which come from all the Points of any Object meet again in so many Points after they have been made to converge by Reflection or Refraction, there they will make a Picture of the Object upon any white Body on which they fall._ So if PR [in _Fig._ 3.] represent any Object without Doors, and AB be a Lens placed at a hole in the Window-shut of a dark Chamber, whereby the Rays that come from any Point Q of that Object are made to converge and meet again in the Point _q_; and if a Sheet of white Paper be held at _q_ for the Light there to fall upon it, the Picture of that Object PR will appear upon the Paper in its proper shape and Colours.
+
+EDITED:
+_Wherever the Rays which come from all the Points of any Object meet again in so many Points after they have been made to converge by Reflection or Refraction, there they will make a Picture of the Object upon any white Body on which they fall._ So if PR [in _Fig._ 3.] represent any Object without Doors, and AB be a Lens placed at a hole in the Window-shut of a dark Chamber, whereby the Rays that come from any Point Q of that Object are made to converge and meet again in the Point _q_; and if a Sheet of white Paper be held at _q_ for the Light there to fall upon it, the Picture of that Object PR will appear upon the Paper in its proper shape and Colours.
+
+=================================================================
+PASSAGE E032
+
+ORIGINAL:
+With a less Angle the Length of the Image was less, the Breadth remaining the same. If the Prism was turned about its Axis that way which made the Rays emerge more obliquely out of the second refracting Surface of the Prism, the Image soon became an Inch or two longer, or more; and if the Prism was turned about the contrary way, so as to make the Rays fall more obliquely on the first refracting Surface, the Image soon became an Inch or two shorter. And therefore in trying this Experiment, I was as curious as I could be in placing the Prism by the above-mention'd Rule exactly in such a Posture, that the Refractions of the Rays at their Emergence out of the Prism might be equal to that at their Incidence on it.
+
+EDITED:
+With a less Angle the Length of the Image was less, the Breadth remaining the same. If the Prism was turned about its Axis that way which made the Rays emerge additional obliquely out of the second refracting Surface of the Prism, the Image soon became an Inch or two longer, or additional; and if the Prism was turned about the contrary way, so as to make the Rays fall additional obliquely on the first refracting Surface, the Image soon became an Inch or two shorter. And therefore in trying this Experiment, I was as curious as I could be in placing the Prism by the above-mention'd Rule exactly in such a Posture, that the Refractions of the Rays at their Emergence out of the Prism might be equal to that at their Incidence on it.
+
+=================================================================
+PASSAGE E037
+
+ORIGINAL:
+And yet according to the Laws of Opticks vulgarly received, they could not possibly be so much inclined to one another.[D] For let EG [_Fig._ 13. (p. 27)] represent the Window-shut, F the hole made therein through which a beam of the Sun's Light was transmitted into the darkened Chamber, and ABC a Triangular Imaginary Plane whereby the Prism is feigned to be cut transversely through the middle of the Light. Or if you please, let ABC represent the Prism it self, looking directly towards the Spectator's Eye with its nearer end: And let XY be the Sun, MN the Paper upon which the Solar Image or Spectrum is cast, and PT the Image it self whose sides towards _v_ and _w_ are Rectilinear and Parallel, and ends towards P and T Semicircular.
+
+EDITED:
+And yet according to the Laws of Opticks vulgarly received, they could not possibly be so much inclined to one another.[D] For let EG [_Fig._ 13. (p. 27)] represent the Window-shut, F the hole made therein through which a beam of the Sun's Light was transmitted into the darkened Chamber, and ABC a Triangular Imaginary Plane whereby the Prism is feigned to be cut transversely through the middle of the Light. Or if you please, let ABC represent the Prism it self, looking directly towards the Spectator's Eye with its nearer end: And let XY be the Sun, MN the Paper upon which the Solar Image or Spectrum is cast, and PT the Image it self whose sides towards _v_ and _w_ are Rectilinear and Parallel, and ends towards P and T Semicircular.
+
+=================================================================
+PASSAGE E038
+
+ORIGINAL:
+YKHP and XLJT are two Rays, the first of which comes from the lower part of the Sun to the higher part of the Image, and is refracted in the Prism at K and H, and the latter comes from the higher part of the Sun to the lower part of the Image, and is refracted at L and J. Since the Refractions on both sides the Prism are equal to one another, that is, the Refraction at K equal to the Refraction at J, and the Refraction at L equal to the Refraction at H, so that the Refractions of the incident Rays at K and L taken together, are equal to the Refractions of the emergent Rays at H and J taken together: it follows by adding equal things to equal things, that the Refractions at K and H taken together, are equal to the Refractions at J and L taken together, and therefore the two Rays being equally refracted, have the same Inclination to one another after Refraction which they had before; that is, the Inclination of half a Degree answering to the Sun's Diameter.
+
+EDITED:
+YKHP and XLJT are two Rays, the first of which comes from the lower part of the Sun to the higher part of the Image, and is refracted in the Prism at K and H, and the latter comes from the higher part of the Sun to the lower part of the Image, and is refracted at L and J. Since the Refractions on both sides the Prism are equal to one another, that is, the Refraction at K equal to the Refraction at J, and the Refraction at L equal to the Refraction at H, so that the Refractions of the incident Rays at K and L taken together, are equal to the Refractions of the emergent Rays at H and J taken together: it follows by adding equal things to equal things, that the Refractions at K and H taken together, are equal to the Refractions at J and L taken together, and thus the two Rays being equally refracted, have the same Inclination to one another after Refraction which they had before; that is, the Inclination of half a Degree answering to the Sun's Diameter.
+
+=================================================================
+PASSAGE E040
+
+ORIGINAL:
+Thus it would be were the two Rays XLJT and YKHP, and all the rest which form the Image P_w_T_v_, alike refrangible. And therefore seeing by Experience it is found that the Image is not round, but about five times longer than broad, the Rays which going to the upper end P of the Image suffer the greatest Refraction, must be more refrangible than those which go to the lower end T, unless the Inequality of Refraction be casual. This Image or Spectrum PT was coloured, being red at its least refracted end T, and violet at its most refracted end P, and yellow green and blue in the intermediate Spaces. Which agrees with the first Proposition, that Lights which differ in Colour, do also differ in Refrangibility.
+
+EDITED:
+Thus it would be were the two Rays XLJT and YKHP, and all the rest which form the Image P_w_T_v_, alike refrangible. And hence seeing by Experience it is found that the Image is not round, but about five times longer than broad, the Rays which going to the upper end P of the Image suffer the greatest Refraction, must be additional refrangible than those which go to the lower end T, unless the Inequality of Refraction be casual. This Image or Spectrum PT was coloured, being red at its least refracted end T, and violet at its most refracted end P, and yellow green and blue in the intermediate Spaces. Which agrees with the first Proposition, that Lights which differ in Colour, do also differ in Refrangibility.
+
+=================================================================
+PASSAGE E085
+
+ORIGINAL:
+And HJK is the third Prism, by which the Sun's Light propagated through the hole F into the dark Chamber, and there passing through those sides of the Prisms AB, BC, CB and CD, is refracted at O to the white Paper PT, falling there partly upon P by a greater Refraction, partly upon T by a less Refraction, and partly upon R and other intermediate places by intermediate Refractions. By turning the Parallelopiped ACBD about its Axis, according to the order of the Letters A, C, D, B, at length when the contiguous Planes BC and CB become sufficiently oblique to the Rays FM, which are incident upon them at M, there will vanish totally out of the refracted Light OPT, first of all the most refracted Rays OP, (the rest OR and OT remaining as before) then the Rays OR and other intermediate ones, and lastly, the least refracted Rays OT.
+
+EDITED:
+And HJK is the third Prism, by which the Sun's Light propagated through the hole F into the dark Chamber, and there passing through those sides of the Prisms AB, BC, CB and CD, is refracted at O to the white Paper PT, falling there partly upon P by a greater Refraction, partly upon T by a less Refraction, and partly upon R and additional intermediate places by intermediate Refractions. By turning the Parallelopiped ACBD about its Axis, according to the order of the Letters A, C, D, B, at length when the contiguous Planes BC and CB become sufficiently oblique to the Rays FM, which are incident upon them at M, there will vanish totally out of the refracted Light OPT, first of all the most refracted Rays OP, (the rest OR and OT remaining as before) then the Rays OR and additional intermediate ones, and lastly, the least refracted Rays OT.
+
+=================================================================
+PASSAGE E089
+
+ORIGINAL:
+But after the most refrangible Rays begin to be totally reflected, and thereby separated out of the emergent Light MO, that Light changes its Colour from white to a dilute and faint yellow, a pretty good orange, a very full red successively, and then totally vanishes. For after the most refrangible Rays which paint the Paper at P with a purple Colour, are by a total Reflexion taken out of the beam of Light MO, the rest of the Colours which appear on the Paper at R and T being mix'd in the Light MO compound there a faint yellow, and after the blue and part of the green which appear on the Paper between P and R are taken away, the rest which appear between R and T (that is the yellow, orange, red and a little green) being mixed in the beam MO compound there an orange; and when all the Rays are by Reflexion taken out of the beam MO, except the least refrangible, which at T appear of a full red, their Colour is the same in that beam MO as afterwards at T, the Refraction of the Prism HJK serving only to separate the differently
+
+EDITED:
+But after the most refrangible Rays begin to be totally reflected, and thereby separated out of the emergent Light MO, that Light changes its Colour from white to a dilute and faint yellow, a pretty good orange, a very full red successively, and then totally vanishes. For after the most refrangible Rays which paint the Paper at P with a purple Colour, are by a total Reflexion taken out of the beam of Light MO, the rest of the Colours which appear on the Paper at R and T being mix'd in the Light MO compound there a faint yellow, and after the blue and part of the green which appear on the Paper between P and R are taken away, the rest which appear between R and T (that is the yellow, orange, red and a little green) being mixed in the beam MO compound there an orange; and when all the Rays are by Reflexion taken out of the beam MO, except the least refrangible, which at T appear of a full red, their Colour is the same in that beam MO as afterwards at T, the Refraction of the Prism HJK serving only to separate the differently
+
+=================================================================
+PASSAGE E098
+
+ORIGINAL:
+If this be done, it will not be necessary to place that Hole very far off, no not beyond the Window. And therefore instead of that Hole, I used the Hole in the Window-shut, as follows. _Exper._ 11. In the Sun's Light let into my darken'd Chamber through a small round Hole in my Window-shut, at about ten or twelve Feet from the Window, I placed a Lens, by which the Image of the Hole might be distinctly cast upon a Sheet of white Paper, placed at the distance of six, eight, ten, or twelve Feet from the Lens. For, according to the difference of the Lenses I used various distances, which I think not worth the while to describe. Then immediately after the Lens I placed a Prism, by which the trajected Light might be refracted either upwards or sideways, and thereby the round Image, which the Lens alone did cast upon the Paper might be drawn out into a long one with Parallel Sides, as in the third Experiment.
+
+EDITED:
+If this be done, it will not be necessary to place that Hole very far off, no not beyond the Window. And thus instead of that Hole, I used the Hole in the Window-shut, as follows. _Exper._ 11. In the Sun's Light let into my darken'd Chamber through a small round Hole in my Window-shut, at about ten or twelve Feet from the Window, I placed a Lens, by which the Image of the Hole might be distinctly cast upon a Sheet of white Paper, placed at the distance of six, eight, ten, or twelve Feet from the Lens. For, according to the distinction of the Lenses I used various distances, which I think not worth the while to describe. Then immediately after the Lens I placed a Prism, by which the trajected Light might be refracted either upwards or sideways, and thereby the round Image, which the Lens alone did cast upon the Paper might be drawn out into a long one with Parallel Sides, as in the third Experiment.
+
+=================================================================
+PASSAGE E142
+
+ORIGINAL:
+For, as the Length of the Rectilinear Sides of the Spectrum would be the whole Length of all the Colours, were the Circles of which (as we shewed) that Spectrum consists contracted and reduced to Physical Points, so in that Case this corrected distance would be the real distance of the two observed Colours. When therefore I farther observed the deepest sensible red, and that blue whose corrected distance from it was 7/12 Parts of the Length of the Rectilinear Sides of the Spectrum, the difference of the distances of their Foci from the Lens was about 3-1/4 Inches, and as 7 to 12, so is 3-1/4 to 5-4/7. When I observed the deepest sensible red, and that indigo whose corrected distance was 8/12 or 2/3 of the Length of the Rectilinear Sides of the Spectrum, the difference of the distances of their Foci from the Lens, was about 3-2/3 Inches, and as 2 to 3, so is 3-2/3 to 5-1/2.
+
+EDITED:
+For, as the Length of the Rectilinear Sides of the Spectrum would be the whole Length of all the Colours, were the Circles of which (as we shewed) that Spectrum consists contracted and reduced to Physical Points, so in that Case this corrected distance would be the real distance of the two observed Colours. When thus I farther observed the deepest sensible red, and that blue whose corrected distance from it was 7/12 Parts of the Length of the Rectilinear Sides of the Spectrum, the distinction of the distances of their Foci from the Lens was about 3-1/4 Inches, and as 7 to 12, so is 3-1/4 to 5-4/7. When I observed the deepest sensible red, and that indigo whose corrected distance was 8/12 or 2/3 of the Length of the Rectilinear Sides of the Spectrum, the distinction of the distances of their Foci from the Lens, was about 3-2/3 Inches, and as 2 to 3, so is 3-2/3 to 5-1/2.
+
