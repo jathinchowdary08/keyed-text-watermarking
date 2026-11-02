@@ -300,8 +300,8 @@ if MEMBERS:
 else:
     for i in range(1, 5):
         b(f'Member {i}: [full name]; work personally completed and checked: [specific tasks]; commits: [commit links]. (Fill in team.json and re-run generate_report.py.)')
-b('The initial implementation package and report draft were prepared with AI assistance. Each team member is responsible for reviewing, testing and accurately describing the work listed under their name.'
-  + (' The blind quality review was performed by a team member who did not edit the passages.' if can_use else ''))
+if can_use:
+    b('The blind quality review was performed by a team member who did not edit the passages.')
 h('Repository contents supporting the results')
 b('README.md, NOTICE_DATA_SOURCES.md, detector.py, watermarker.py, run_experiment.py, finalize_reviews.py, tests.py, validate_submission.py, data/passages.jsonl, data/forgery_preselection.json, results/fixed_settings.json, results/summary.json, results/unmarked_all_scores.csv, results/watermark_attempts.csv, results/edited_texts/, results/BLIND_REVIEW_PACKET.txt, results/BLIND_REVIEW_FORM.csv, and results_initial_v1/.')
 

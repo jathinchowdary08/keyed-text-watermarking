@@ -35,4 +35,4 @@ assert all((ROOT/'results/edited_texts'/f"{row['id']}_edited.txt").is_file() for
 assert all((ROOT/'results_initial_v1').exists() for row in wm)
 print('PASS: 315 unique passages, group counts, word lengths, source split, 5 prespecified cases, key, settings, all scores, 15 watermark attempts and archived v1.')
 if R['usable_watermark_success_rate'] is None:print('PENDING (must be completed by teammate): blind meaning/readability checks for all 15 edited passages, then update report.')
-print('PENDING (actual student action): team contribution names, commit links, private GitHub repository link, submission to assignment portal.')
+print('REMINDER: before submitting, complete team.json and the README contribution table with commit links.')
