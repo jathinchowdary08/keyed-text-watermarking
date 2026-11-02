@@ -1,9 +1,10 @@
-# Keyed Text Watermarking — Milestone 1
+# Keyed Text Watermarking — Milestone 1 (Team Fourtified)
 
 Milestone 1 of the Keyed Text Watermarking project: the detector, the calibration and evaluation experiments, the blind quality review, and the threat model. The Milestone 2 service and attacks are not part of this milestone. The key in `secrets/key.hex` is an experiment-only demonstration key, never a production secret. All results in `results/` are measured outputs.
 
 ## Team
 
+Team name: **Fourtified**  
 Course: Data Security and Privacy
 
 | Name | KSU ID | KSU email |
@@ -19,12 +20,12 @@ Course: Data Security and Privacy
 - `watermarker.py`: deterministic, HMAC-guided, hand-built one-word synonym substitutions, with edit log, changed-word counts, and stopping rule.
 - `run_experiment.py`: calibration, threshold selection, and evaluation with one locked key and fixed settings.
 - `finalize_reviews.py`: reads the blind review form and computes usable outputs and the usable watermarking success rate.
-- `generate_report.py`: builds `report/Milestone_1_Report.pdf` from the results and `team.json`.
+- `generate_report.py`: builds `report/Fourtified_Milestone_1_Report.pdf` from the results and `team.json`.
 - `tests.py`: unit tests. `validate_submission.py`: dataset and results integrity checks.
 - `data/passages.jsonl`: **315 distinct source passages** (unmarked originals kept). `data/forgery_preselection.json`: the five evaluation passages selected for query-access forgery before scoring.
 - `results/`: candidate thresholds, locked settings, 300 unmarked scores (150/150), all 15 watermarking attempts with original and edited texts and change logs, length-group results, the repetition example, the blind review packet and completed form, and verified quality results.
 - `results_initial_v1/`: the original evaluation run, kept after a post-evaluation stopping-rule fix (see below).
-- `report/Milestone_1_Report.pdf`: the report (6-page body; references and contributions on page 7).
+- `report/Fourtified_Milestone_1_Report.pdf`: the report (6-page body; references and contributions on page 7).
 - `NOTICE_DATA_SOURCES.md`: source references and licences.
 
 ## Quick start (Python 3.10+)

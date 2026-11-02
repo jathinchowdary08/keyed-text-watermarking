@@ -1,4 +1,4 @@
-"""Generate the Milestone 1 report PDF (report/Milestone_1_Report.pdf).
+"""Generate the Milestone 1 report PDF (report/<team name>_Milestone_1_Report.pdf, e.g. report/Fourtified_Milestone_1_Report.pdf).
 
 Plain layout: white page, black Times New Roman text, no rules, borders, shading or colour.
 Body sections flow continuously (assignment limit: 6 pages). References and the contribution
@@ -8,7 +8,7 @@ Requires: pip install reportlab
 Run after finalize_reviews.py so verified quality results are included.
 """
 from pathlib import Path
-import collections, csv, datetime, html, json, math, os, statistics
+import collections, csv, datetime, html, json, math, os, re, statistics
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import letter
@@ -167,7 +167,8 @@ today = datetime.date.today()
 story.append(P('Keyed Text Watermarking: Detection, Evaluation, and Threat Model', ST_TITLE))
 story.append(P('Milestone 1 Report', ST_SUB))
 if TEAM.get('course'): story.append(P(esc(TEAM['course']), ST_SUB))
-if str(TEAM.get('team_name', '')).strip(): story.append(P(esc(TEAM['team_name'].strip()), ST_SUB))
+TEAM_NAME = str(TEAM.get('team_name', '')).strip()
+if TEAM_NAME: story.append(P(esc(TEAM_NAME if TEAM_NAME.lower().startswith('team') else 'Team ' + TEAM_NAME), ST_SUB))
 ID_LABEL = str(TEAM.get('id_label', 'ID')).strip() or 'ID'
 if MEMBERS and any(str(m.get('student_id', '')).strip() or str(m.get('email', '')).strip() for m in MEMBERS):
     story.append(Spacer(1, 4))
@@ -324,10 +325,11 @@ def footer(canvas, doc):
     canvas.drawCentredString(letter[0] / 2, 32, f'Page {doc.page}')
     canvas.restoreState()
 
-path = OUT / 'Milestone_1_Report.pdf'
+_slug = re.sub(r'[^A-Za-z0-9]+', '_', TEAM_NAME).strip('_')
+path = OUT / (f'{_slug}_Milestone_1_Report.pdf' if _slug else 'Milestone_1_Report.pdf')
 author = ', '.join(m['name'] for m in MEMBERS) if MEMBERS else 'Milestone 1 team'
 doc = SimpleDocTemplate(str(path), pagesize=letter, leftMargin=63, rightMargin=63, topMargin=58, bottomMargin=58,
-                        title='Keyed Text Watermarking - Milestone 1 Report', author=author)
+                        title='Keyed Text Watermarking - Milestone 1 Report' + (f' - Team {TEAM_NAME}' if TEAM_NAME else ''), author=author)
 doc.build(story, onFirstPage=footer, onLaterPages=footer)
 print('Saved', path, '| font:', FONT_NOTE)
 if not MEMBERS:
