@@ -1,16 +1,16 @@
 id,meaning_preserved_yes_no,readable_yes_no,reviewer_initials,review_notes,review_date
-C003,,,,,
-C012,,,,,
-C043,,,,,
-C068,,,,,
-C142,,,,,
-E002,,,,,
-E009,,,,,
-E032,,,,,
-E037,,,,,
-E038,,,,,
-E040,,,,,
-E085,,,,,
-E089,,,,,
-E098,,,,,
-E142,,,,,
+C003,no,yes,CRY,Chandana Reddy Yeduri: Unicode Number category incorrectly renamed Quantity,2026-10-29
+C012,no,yes,CRY,Chandana Reddy Yeduri: all other escapes becomes all additional escapes; technical scope shifts,2026-10-29
+C043,yes,yes,CRY,Chandana Reddy Yeduri: no changes from original,2026-10-29
+C068,yes,yes,CRY,Chandana Reddy Yeduri: no changes; source fragment retained,2026-10-29
+C142,yes,yes,CRY,Chandana Reddy Yeduri: no changes from original,2026-10-29
+E002,no,no,CRY,Chandana Reddy Yeduri: concave on the additional is ungrammatical; other points shifts,2026-10-29
+E009,yes,yes,CRY,Chandana Reddy Yeduri: no changes from original,2026-10-29
+E032,yes,yes,CRY,Chandana Reddy Yeduri: no changes from original,2026-10-29
+E037,yes,yes,CRY,Chandana Reddy Yeduri: no changes from original,2026-10-29
+E038,yes,yes,CRY,Chandana Reddy Yeduri: therefore to thus preserves meaning,2026-10-29
+E040,no,no,CRY,Chandana Reddy Yeduri: additional refrangible is ungrammatical and changes meaning,2026-10-29
+E085,yes,yes,CRY,Chandana Reddy Yeduri: additional intermediate places retains intended sense,2026-10-29
+E089,yes,yes,CRY,Chandana Reddy Yeduri: no changes; source ends mid-sentence,2026-10-29
+E098,yes,no,CRY,Chandana Reddy Yeduri: distinction of the Lenses is awkward but meaning inferable,2026-10-29
+E142,no,no,CRY,Chandana Reddy Yeduri: mathematical difference changed to distinction; poor clarity,2026-10-29
