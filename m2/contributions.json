@@ -3,7 +3,7 @@
   "members": [
     {"name":"Jathin Chava","work":"","commit_links":[]},
     {"name":"Chandana Reddy Yeduri","work":"Performed the independent blind quality review of all 25 Milestone 2 attack variants (meaning preserved and readability, with notes), comparing removal variants against both the original and the watermarked input, and committed the completed review form.","commit_links":["https://github.com/jathinchowdary08/keyed-text-watermarking/commit/9ccb0e241df8af46480694992ae1c8febb959682","https://github.com/jathinchowdary08/keyed-text-watermarking/commit/d97e9bfc7b2571d4312f52fc002fbaef32e7866d"]},
-    {"name":"Harshitha Sadineni","work":"","commit_links":[]},
+    {"name":"Harshitha Sadineni","work":"Ran an independent fresh-clone reproducibility check of Milestone 2 on macOS (Python 3.13): all root tests, the data validator and the M2 service security tests (401/403/429, restart persistence, private logs) passed; re-ran all six attack experiments with counts matching the recorded results; rebuilt both PDFs; documented everything in m2/QA_REPRODUCIBILITY.md.","commit_links":["https://github.com/jathinchowdary08/keyed-text-watermarking/commit/05a1c85957a6a409dcd0658d70ca6bcbf8cc4848"]},
     {"name":"Vijaya Durga Kilaru","work":"","commit_links":[]}
   ]
 }
