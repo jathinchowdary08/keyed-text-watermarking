@@ -23,22 +23,34 @@ V=S['counts']
 REVIEW_DONE=str(S.get('review_status','')).startswith('Completed')
 VERIFIED_TOTAL=sum(1 for r in R if r.get('usable_success_verified') is True)
 WIDTH,HEIGHT=letter
-MARGIN=49
+MARGIN=63
 COL=WIDTH-2*MARGIN
 
-FONT='Helvetica';FONT_B='Helvetica-Bold'
-for name,path in [('LiberationSerif','/usr/share/fonts/truetype/liberation2/LiberationSerif-Regular.ttf'),
-                  ('LiberationSerif-Bold','/usr/share/fonts/truetype/liberation2/LiberationSerif-Bold.ttf')]:
-    if Path(path).exists():pdfmetrics.registerFont(TTFont(name,path))
-if 'LiberationSerif' in pdfmetrics.getRegisteredFontNames():FONT='LiberationSerif';FONT_B='LiberationSerif-Bold'
+# Same plain layout as the Milestone 1 report: black Times New Roman text, no rules or colour.
+def _register_times():
+    import os
+    win=Path(os.environ.get('WINDIR',r'C:\Windows'))/'Fonts'
+    sets=[[win/'times.ttf',win/'timesbd.ttf',win/'timesi.ttf',win/'timesbi.ttf'],
+          [Path('/System/Library/Fonts/Supplemental')/f'Times New Roman{s}.ttf' for s in ('',' Bold',' Italic',' Bold Italic')],
+          [Path('/Library/Fonts')/f'Times New Roman{s}.ttf' for s in ('',' Bold',' Italic',' Bold Italic')],
+          [Path('/usr/share/fonts/truetype/msttcorefonts')/f'Times_New_Roman{s}.ttf' for s in ('','_Bold','_Italic','_Bold_Italic')]]
+    for paths in sets:
+        if all(p.exists() for p in paths):
+            names=('TNR','TNR-Bold','TNR-Italic','TNR-BoldItalic')
+            for n,p in zip(names,paths):pdfmetrics.registerFont(TTFont(n,str(p)))
+            pdfmetrics.registerFontFamily('TNR',normal='TNR',bold='TNR-Bold',italic='TNR-Italic',boldItalic='TNR-BoldItalic')
+            return 'TNR','TNR-Bold'
+    return 'Times-Roman','Times-Bold'
+FONT,FONT_B=_register_times()
 styles={
- 'title':ParagraphStyle('TitleX',fontName=FONT_B,fontSize=16,leading=18,spaceAfter=8),
- 'subtitle':ParagraphStyle('subx',fontName=FONT,fontSize=9.6,leading=12,spaceAfter=10),
- 'h':ParagraphStyle('HX',fontName=FONT_B,fontSize=11.2,leading=13,spaceBefore=11,spaceAfter=5,keepWithNext=True),
- 'p':ParagraphStyle('PX',fontName=FONT,fontSize=9.25,leading=12.4,spaceAfter=6),
- 'tiny':ParagraphStyle('TX',fontName=FONT,fontSize=8,leading=10.8,spaceAfter=5),
- 'cell':ParagraphStyle('cellX',fontName=FONT,fontSize=8.25,leading=10),
- 'cellh':ParagraphStyle('cellhX',fontName=FONT_B,fontSize=8.3,leading=10),
+ 'title':ParagraphStyle('TitleX',fontName=FONT_B,fontSize=16,leading=20,spaceAfter=4,alignment=TA_CENTER),
+ 'subtitle':ParagraphStyle('subx',fontName=FONT,fontSize=11,leading=14,spaceAfter=2,alignment=TA_CENTER),
+ 'h':ParagraphStyle('HX',fontName=FONT_B,fontSize=12,leading=15,spaceBefore=10,spaceAfter=4,keepWithNext=True),
+ 'p':ParagraphStyle('PX',fontName=FONT,fontSize=11,leading=14,spaceAfter=6),
+ 'tiny':ParagraphStyle('TX',fontName=FONT,fontSize=10,leading=12.5,spaceAfter=6),
+ 'cell':ParagraphStyle('cellX',fontName=FONT,fontSize=10,leading=12),
+ 'cellh':ParagraphStyle('cellhX',fontName=FONT_B,fontSize=10,leading=12),
+ 'mp':ParagraphStyle('MPX',fontName=FONT,fontSize=10.5,leading=13,spaceAfter=5),
 }
 
 
@@ -48,22 +60,47 @@ def table(rows, widths=None):
     rr=[]
     for i,row in enumerate(rows):
         rr.append([para(html.escape(str(t)),'cellh' if i==0 else 'cell') for t in row])
-    t=Table(rr,colWidths=widths or [COL/len(rr[0])]*len(rr[0]),repeatRows=1,hAlign='LEFT')
-    t.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'TOP'),('LINEBELOW',(0,0),(-1,0),.55,colors.black),
-      ('LINEBELOW',(0,1),(-1,-1),.25,colors.HexColor('#C9D0D6')),
-      ('LEFTPADDING',(0,0),(-1,-1),4),('RIGHTPADDING',(0,0),(-1,-1),4),
-      ('TOPPADDING',(0,0),(-1,-1),4),('BOTTOMPADDING',(0,0),(-1,-1),4)]))
-    return t
+    t=Table(rr,colWidths=widths or [COL/len(rr[0])]*len(rr[0]),repeatRows=1,hAlign='LEFT',spaceAfter=8)
+    t.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'TOP'),
+      ('LEFTPADDING',(0,0),(-1,-1),0),('RIGHTPADDING',(0,0),(-1,-1),8),
+      ('TOPPADDING',(0,0),(-1,-1),2),('BOTTOMPADDING',(0,0),(-1,-1),3),
+      ('BOTTOMPADDING',(0,0),(-1,0),5)]))
+    return KeepTogether([t]) if len(rr)<=10 else t  # never split short tables across pages
 
 def foot(canvas,doc):
-    canvas.setFont(FONT,8)
-    canvas.drawString(MARGIN,33,'Fourtified | Data Security and Privacy')
-    canvas.drawRightString(WIDTH-MARGIN,33,str(doc.page))
+    canvas.saveState()
+    canvas.setFont(FONT,10);canvas.setFillColor(colors.black)
+    canvas.drawCentredString(WIDTH/2,32,f'Page {doc.page}')
+    canvas.restoreState()
+
+def title_block(title,kind,extra_lines=(),members=True):
+    """Centred title block in the Milestone 1 report style (names, KSU IDs, emails, repository, date)."""
+    today=date.today()
+    out=[para(title,'title'),para(kind,'subtitle')]
+    if TEAM.get('course'):out.append(para(html.escape(TEAM['course']),'subtitle'))
+    out.append(para('Team '+html.escape(TEAM.get('team_name','Fourtified')),'subtitle'))
+    if members:
+        out.append(Spacer(1,4))
+        for m in TEAM['members']:
+            out.append(para(', '.join(html.escape(str(x)) for x in
+                [m['name'],f"{TEAM.get('id_label','ID')} {m.get('student_id','')}".strip(),m.get('email','')] if str(x).strip()),'subtitle'))
+        out.append(Spacer(1,4))
+    for line in extra_lines:out.append(para(line,'subtitle'))
+    if TEAM.get('repository_url'):
+        u=html.escape(TEAM['repository_url']);out.append(para(f'Repository: <link href="{u}">{u}</link>','subtitle'))
+    out+=[para(f'{today:%B} {today.day}, {today.year}','subtitle'),Spacer(1,10)]
+    return out
+
+def commit_link(u):
+    """Clickable commit URL, shown with the short 7-character id like the Milestone 1 report."""
+    base,sha=u.rstrip('/').rsplit('/',1)
+    return f'<link href="{html.escape(u)}">{html.escape(base)}/{html.escape(sha[:7])}</link>'
 
 
-def doc(path,story):
+def doc(path,story,title):
     D=SimpleDocTemplate(str(path),pagesize=letter,leftMargin=MARGIN,rightMargin=MARGIN,
-       topMargin=42,bottomMargin=46,title=Path(path).stem,author='Fourtified')
+       topMargin=58,bottomMargin=58,title=title+' - Team '+TEAM.get('team_name','Fourtified'),
+       author=', '.join(m['name'] for m in TEAM['members']))
     D.build(story,onFirstPage=foot,onLaterPages=foot)
 
 
@@ -78,8 +115,7 @@ def question_counts(attack,config):
 
 
 def build_report():
-    st=[para('Milestone 2: Detection Service, Attacks, and Policy Evidence','title'),
-        para('Team Fourtified | Data Security and Privacy | Fixed Milestone 1 inputs and settings','subtitle')]
+    st=title_block('Keyed Text Watermarking: Detection Service, Attacks, and Policy','Milestone 2 Report')
     st += [h('1. Scope, key material, and eligibility'),
       para('Milestone 2 uses exactly the 10 unmarked evaluation originals and their 10 saved Milestone 1 watermarked outputs. '
            'The 5 originals preselected for detector-query forgery are E032, E037, E038, E040 and E089; E032 is '
@@ -115,7 +151,6 @@ def build_report():
            'tests share one 100-request allowance per passage. All manual editing time is 0 minutes; automated '
            'duration is recorded by monotonic timers. The driver measures simulated elapsed time and counts rejected '
            'requests. Quality decisions require a teammate who did not edit the text and who is blinded to scores.')]
-    st.append(PageBreak())
     st += [h('4. Query-access removal'),
       para('The query-only removal attacker starts from the eligible watermarked E032 passage and tries context-free '
            'public-lexicon word substitutions, submitting each candidate to the score-response service. A substitution '
@@ -156,7 +191,6 @@ def build_report():
            'one query every 3 simulated seconds, consistent with 20 requests/minute; this avoids HTTP 429 in these '
            'attacks but increases elapsed time. The direct service test separately proves actual rate-limit rejections. '
            'Preparation requests, editing requests, clock duration, changed-word counts and errors are saved per run.')]
-    st.append(PageBreak())
     st += [h('7. Measured outcomes and independent quality checks'),
        para('Each denominator is the count of <b>eligible</b> passages, not the number originally screened. A '
             'detector goal does <b>not</b> establish a usable attack: the attack outputs need independent blind '
@@ -194,7 +228,6 @@ def build_report():
             'Its baseline and after-edit scores under the fixed key are '+fmt(EX['start_score'])+' and '+fmt(EX['final_score'])+
             '. The example illustrates the mechanics of a keyed substitution attempt; it is not evidence of '
             'an eligible or human-reviewed attack success.')]
-    st.append(PageBreak())
     st += [h('10. Reliability, quality, and interpretation'),
         para('The blind attack-review packet contains the unmarked source, the watermarked starting text when '
              'applicable, and each new edit, without scores or flags. A teammate who did not edit a passage '
@@ -240,7 +273,6 @@ def build_report():
              'The driver checks the original key and passage hashes and keeps settings fixed. All attack '
              'attempts, independent budgets and failed cases are saved. Only the team local demonstration '
              'service was tested, with no external services or real authors targeted.')]
-    st.append(PageBreak())
     st += [h('14. Complete attack attempt ledger'),
         para('All 25 attack variants, including unchanged outputs and failures, are listed below. '
              'Req/rej means submitted detection requests / rejected requests; simulated seconds '
@@ -269,37 +301,50 @@ def build_report():
              'hidden driver-only start/end scores are saved in '
              '<font name="Courier">m2/results/attempts.json</font>.')]
     st.append(PageBreak())
-    st += [h('References and contributions (excluded from six-page body limit)'),
-           para('Course assignment, <i>Keyed Text Watermarking: Detection, Attacks, and Policy</i>, '
-                'Sections 2, 4, 5.1–5.3, 6–7. '),
-           para('Kirchenbauer et al. (2023), <i>A Watermark for Large Language Models</i>, '
-                'https://arxiv.org/abs/2301.10226. This project uses word substitutions rather than '
-                'generation-time token sampling.'),
-           para('Go Project. <i>The Go Programming Language Specification</i>, BSD-3-Clause; '
-                'https://go.dev/ref/spec (M1 calibration only). Isaac Newton, <i>Opticks</i> (1730), '
-                'public domain; https://www.gutenberg.org/ebooks/33504 (M1 evaluation only).'),
-           para('Service and experiment implementation details, datasets and all result artifacts are '
-                'in the private team repository https://github.com/jathinchowdary08/keyed-text-watermarking '
-                '(Milestone 2 work is in the m2/ folder; see m2/README.md).'),
-           h('Milestone 2 contribution statement'),
-           para('All four Milestone 2 contribution descriptions and relevant commit links are recorded below. '
-                'They describe the work reported by the team and must be checked against the actual GitHub history.'
-                if all(c.get('work') and c.get('commit_links') for c in CONTR.get('members', []))
-                else 'These Milestone 2 contribution descriptions and commit links must be completed by the '
-                     'individual team members before submission. Milestone 1 commits are not evidence of new M2 work.'),
-           table([['Team member','M2 contribution (verify)','M2 commit link(s)'],
-              *[[m['name'],c.get('work') or '(team to complete)',
-                 ', '.join(c.get('commit_links',[])) or '(team to complete)']
-                for m in TEAM['members'] for c in CONTR['members'] if c['name']==m['name']]],
-                [155,190,COL-345])]
-    path=OUT/'Fourtified_Milestone_2_Report.pdf';doc(path,st);return path
+    complete=all(c.get('work') and c.get('commit_links') for c in CONTR.get('members',[]))
+    st += [para('References and Contribution Statement','title'),
+           para('This page is outside the six-page report limit.','subtitle'),Spacer(1,8),
+           h('References'),
+           para('Course assignment. <i>Keyed Text Watermarking: Detection, Attacks, and Policy</i>. '
+                'Data Security and Privacy, Sections 2, 4, 5.1–5.3 and 6–7.','tiny'),
+           para('Kirchenbauer, J., Geiping, J., Wen, Y., Katz, J., Miers, I., and Goldstein, T. (2023). A Watermark '
+                'for Large Language Models. <i>Proceedings of the 40th International Conference on Machine Learning</i>, '
+                'PMLR 202, 17061-17084. https://arxiv.org/abs/2301.10226','tiny'),
+           para('The Go Authors. <i>The Go Programming Language Specification.</i> BSD-3-Clause licence. '
+                'https://go.dev/ref/spec (licence: https://go.dev/LICENSE). Source of the Milestone 1 calibration passages.','tiny'),
+           para('Newton, I. (1730). <i>Opticks</i>, 4th edition. Public domain; Project Gutenberg eBook #33504, '
+                'https://www.gutenberg.org/ebooks/33504. Source of the evaluation passages used in Milestones 1 and 2.','tiny'),
+           h('Contribution statement')]
+    for m in TEAM['members']:
+        c=next((c for c in CONTR['members'] if c['name']==m['name']),{})
+        links=[l for l in c.get('commit_links',[]) if str(l).strip()]
+        st.append(para(f"<b>{html.escape(m['name'])}</b>: {html.escape(c.get('work','').strip() or '[work not yet described]')}"
+                       +(' Commits: '+', '.join(commit_link(l) for l in links)+'.' if links else ' Commits: [add commit links].'),'tiny'))
+    if not complete:
+        st.append(para('These Milestone 2 contribution descriptions and commit links must be completed by the '
+                       'individual team members before submission. Milestone 1 commits are not evidence of new M2 work.','tiny'))
+    if REVIEW_DONE:
+        st.append(para('The blind quality review was performed by a team member who did not edit the attack passages.','tiny'))
+    st += [h('Repository contents supporting the results'),
+           para('m2/README.md, m2/service.py, m2/service_client.py, m2/public_attack_tools.py, m2/query_attacks.py, '
+                'm2/key_attacks.py, m2/run_m2_experiments.py, m2/test_service.py, m2/finalize_m2_reviews.py, '
+                'm2/generate_m2_reports.py, m2/results/attempts.json, m2/results/preparation.json, '
+                'm2/results/summary.json, m2/results/service_audits.json, m2/results/ARTIFICIAL_EXAMPLE.json, '
+                'm2/quality/BLIND_M2_REVIEW_PACKET.txt, m2/quality/BLIND_M2_REVIEW_FORM.csv, '
+                'm2/QA_REPRODUCIBILITY.md and m2/contributions.json, together with the locked Milestone 1 inputs '
+                '(data/passages.jsonl, data/forgery_preselection.json, results/fixed_settings.json and '
+                'results/edited_texts/).','tiny')]
+    path=OUT/'Fourtified_Milestone_2_Report.pdf';doc(path,st,'Keyed Text Watermarking - Milestone 2 Report');return path
 
 
 def build_memo():
+    saved_p=styles['p'];styles['p']=styles['mp']
     n=10000;fp=70/150
-    docs=[para('Policy Memorandum: Watermark Detector Deployment','title'),
-          para('Fourtified | To: Hypothetical University Detection Service Operator | Milestone 2','subtitle'),
-          h('Recommendation and refused uses'),
+    names=[m['name'] for m in TEAM['members']]
+    docs=title_block('Policy Memorandum: Watermark Detector Deployment','Milestone 2 Policy Memo',
+          extra_lines=['Prepared by: '+html.escape(', '.join(names[:-1])+' and '+names[-1]),
+                       'To: Hypothetical University Detection Service Operator'],members=False)
+    docs += [h('Recommendation and refused uses'),
           para('<b>Do not deploy this detector for cheating allegations, discipline, admissions, employment, '
                'authorship determination, or automatic sanctions.</b> A tightly restricted pilot for research '
                'and debugging with consented, non-sensitive text may be considered, with no automated '
@@ -335,7 +380,6 @@ def build_memo():
                'If an appeal requires evidence, store a case-specific, consented encrypted copy only '
                'for the active appeal plus 30 days, then delete. Restrict and log auditor access; '
                'publish a plain-language privacy notice and provide a documented deletion request path.')]
-    docs.append(PageBreak())
     docs += [h('Human review and meaningful appeal'),
        para('A flagged person must receive the detector version, key version reference (not the key), '
             'threshold, decision, an explanation of error rates and the limitations of inference, and '
@@ -375,7 +419,7 @@ def build_memo():
             'are from the Go language specification and Newton’s <i>Opticks</i>, which poorly '
             'represent modern student submissions. Local attack tests do not establish real-world '
             'robustness or external service vulnerability.')]
-    path=OUT/'Fourtified_Milestone_2_Policy_Memo.pdf';doc(path,docs);return path
+    path=OUT/'Fourtified_Milestone_2_Policy_Memo.pdf';doc(path,docs,'Keyed Text Watermarking - Milestone 2 Policy Memo');styles['p']=saved_p;return path
 
 if __name__=='__main__':
     print(build_report())
