@@ -2,7 +2,7 @@
   "note": "Complete with genuine Milestone 2 contributions and real commit URLs. Do NOT copy M1 contributions and claim they are M2 work.",
   "members": [
     {"name":"Jathin Chava","work":"","commit_links":[]},
-    {"name":"Chandana Reddy Yeduri","work":"","commit_links":[]},
+    {"name":"Chandana Reddy Yeduri","work":"Performed the independent blind quality review of all 25 Milestone 2 attack variants (meaning preserved and readability, with notes), comparing removal variants against both the original and the watermarked input, and committed the completed review form.","commit_links":["https://github.com/jathinchowdary08/keyed-text-watermarking/commit/9ccb0e241df8af46480694992ae1c8febb959682","https://github.com/jathinchowdary08/keyed-text-watermarking/commit/d97e9bfc7b2571d4312f52fc002fbaef32e7866d"]},
     {"name":"Harshitha Sadineni","work":"","commit_links":[]},
     {"name":"Vijaya Durga Kilaru","work":"","commit_links":[]}
   ]
