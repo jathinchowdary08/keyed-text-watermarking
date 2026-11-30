@@ -279,7 +279,8 @@ def build_report():
                 'https://go.dev/ref/spec (M1 calibration only). Isaac Newton, <i>Opticks</i> (1730), '
                 'public domain; https://www.gutenberg.org/ebooks/33504 (M1 evaluation only).'),
            para('Service and experiment implementation details, datasets and all result artifacts are '
-                'in the private team repository; see m2/README.md.'),
+                'in the private team repository https://github.com/jathinchowdary08/keyed-text-watermarking '
+                '(Milestone 2 work is in the m2/ folder; see m2/README.md).'),
            h('Milestone 2 contribution statement'),
            para('All four Milestone 2 contribution descriptions and relevant commit links are recorded below. '
                 'They describe the work reported by the team and must be checked against the actual GitHub history.'
