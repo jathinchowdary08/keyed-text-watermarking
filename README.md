@@ -91,3 +91,26 @@ python tests.py
 python validate_submission.py
 python generate_report.py
 ```
+
+## Milestone 2 — Local detector service, attacks and deployment policy
+
+Milestone 1 was submitted separately. Milestone 2 code, documented
+local experiments, review artifacts, and reports are in [m2/](m2/README.md).
+
+From the repository root, with Python 3.10+:
+
+    python tests.py
+    python validate_submission.py
+    python m2/test_service.py
+    python -m pip install reportlab
+    python m2/generate_m2_reports.py
+
+The experiment driver is `python m2/run_m2_experiments.py`;
+run it only in a separate scratch clone, because it replaces M2
+experiment results and the BLIND review form.
+
+Final PDFs: m2/report/Fourtified_Milestone_2_Report.pdf and
+m2/report/Fourtified_Milestone_2_Policy_Memo.pdf.
+
+See m2/contributions.json and the report contribution page for
+Milestone 2 team contributions and GitHub commit links.
