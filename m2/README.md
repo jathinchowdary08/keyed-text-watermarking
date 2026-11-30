@@ -1,6 +1,6 @@
 # Fourtified: Milestone 2 — Local Service, Attacks, and Policy
 
-**Milestone 1 has been submitted. This folder is NEW Milestone 2 work, not a replacement for M1.** The M2 service, attack implementations, experiment results, PDF report and policy memo are included. The independent blinded quality reviews **of attack outputs** have **not** been completed; do not represent detector-level success as usable attack success until a teammate completes `quality/BLIND_M2_REVIEW_FORM.csv` without seeing the scoring outputs.
+**Milestone 1 has been submitted. This folder is NEW Milestone 2 work, not a replacement for M1.** The M2 service, attack implementations, experiment results, PDF report and policy memo are included. A teammate who did not edit the attack passages independently reviewed all 25 attack variants for meaning and readability (`quality/BLIND_M2_REVIEW_FORM.csv`), and `finalize_m2_reviews.py` recorded the verified usable-attack counts in `results/summary.json` and `results/attempts.json`. A separate fresh-clone reproducibility check is documented in `QA_REPRODUCIBILITY.md`.
 
 ## Locked experiment material
 
@@ -43,9 +43,9 @@ The service/attacks/tests/driver use only Python stdlib. `reportlab` is required
 
 ## Reading the experiment outputs
 
-`results/attempts.json`: per-variant ID, original and attacked text, exact hidden final score (driver only), eligibility, detector goal, request and rejection count, simulated time, automated editing time, changed-word count and **null independent quality**. `results/preparation.json`: every repeated-word color query and response under all three configurations. `results/summary.json`: denominators and detector-only metrics. `results/service_audits.json`: privacy and metadata checks. No detector response was given to the reviewer.
+`results/attempts.json`: per-variant ID, original and attacked text, exact hidden final score (driver only), eligibility, detector goal, request and rejection count, simulated time, automated editing time, changed-word count and the independent quality judgments with `usable_success_verified` (filled by `finalize_m2_reviews.py`). `results/preparation.json`: every repeated-word color query and response under all three configurations. `results/summary.json`: denominators, detector-only metrics and verified usable success counts. `results/service_audits.json`: privacy and metadata checks. No detector response was given to the reviewer.
 
-### Quality review required before submission
+### Quality review procedure (completed)
 
 Give a teammate who **did not edit these passages** *only* `quality/BLIND_M2_REVIEW_PACKET.txt` and the blank `quality/BLIND_M2_REVIEW_FORM.csv`; do not show them `results/`, logs, hidden scores, or the report until decisions are saved. Review meaning and readability independently; for removal compare attacked output both to M1 watermarked and to original. They must record YES/NO, initials and actual review date. Run `python m2/finalize_m2_reviews.py` to validate their answers and update success rates; then regenerate the PDFs. Never invent or backdate a teammate's review. Detector-only success is **not** a verified usable success.
 
@@ -53,7 +53,7 @@ Give a teammate who **did not edit these passages** *only* `quality/BLIND_M2_REV
 
 - `report/Fourtified_Milestone_2_Report.pdf`: technical report, **≤6 body pages**, references and actual team contribution statement may be on extra page.
 - `report/Fourtified_Milestone_2_Policy_Memo.pdf`: **≤2 pages**. Recommends no high-stakes deployment because M1 false positives are 70/150; addresses 10,000 annual submissions (≈4,667 false flags, unrepresentative sample), access, retention, appeals, response modes and key compromise, per-account key tracking and cross-key false matches.
-- Contributions **for Milestone 2** need genuine team tasks and real commit links entered in `m2/contributions.json` before submission. Existing M1 contributions do **not** establish M2 contributions.
+- Milestone 2 contributions and links to each member's own M2 commits are recorded in `m2/contributions.json` and printed on the report's contribution page. M1 contributions are listed separately in the root README.
 
 ## Limits
 

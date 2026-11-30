@@ -1,9 +1,9 @@
 {
-  "note": "Complete with genuine Milestone 2 contributions and real commit URLs. Do NOT copy M1 contributions and claim they are M2 work.",
+  "note": "Genuine Milestone 2 contributions of each team member, with links to their own Milestone 2 commits.",
   "members": [
-    {"name":"Jathin Chava","work":"","commit_links":[]},
+    {"name":"Jathin Chava","work":"Imported the Milestone 2 service, attack code, experiment results and draft reports into the repository (including Windows UTF-8 compatibility updates to the M2 scripts), documented Milestone 2 in the root README, coordinated the team tasks, validated the blind review with finalize_m2_reviews.py, recorded contributions, and regenerated the final report and memo.","commit_links":["https://github.com/jathinchowdary08/keyed-text-watermarking/commit/fddd12dc23f33c7580e1590cfea0437089118130","https://github.com/jathinchowdary08/keyed-text-watermarking/commit/3c381fc1367d6f4c37874bb0330ee9f0af726ba4"]},
     {"name":"Chandana Reddy Yeduri","work":"Performed the independent blind quality review of all 25 Milestone 2 attack variants (meaning preserved and readability, with notes), comparing removal variants against both the original and the watermarked input, and committed the completed review form.","commit_links":["https://github.com/jathinchowdary08/keyed-text-watermarking/commit/9ccb0e241df8af46480694992ae1c8febb959682","https://github.com/jathinchowdary08/keyed-text-watermarking/commit/d97e9bfc7b2571d4312f52fc002fbaef32e7866d"]},
     {"name":"Harshitha Sadineni","work":"Ran an independent fresh-clone reproducibility check of Milestone 2 on macOS (Python 3.13): all root tests, the data validator and the M2 service security tests (401/403/429, restart persistence, private logs) passed; re-ran all six attack experiments with counts matching the recorded results; rebuilt both PDFs; documented everything in m2/QA_REPRODUCIBILITY.md.","commit_links":["https://github.com/jathinchowdary08/keyed-text-watermarking/commit/05a1c85957a6a409dcd0658d70ca6bcbf8cc4848"]},
-    {"name":"Vijaya Durga Kilaru","work":"","commit_links":[]}
+    {"name":"Vijaya Durga Kilaru","work":"Reviewed the policy memo against all ten Milestone 2 policy requirements and revised the access-control section in the memo source to name separate least-privilege submitter, auditor and admin roles and to require server-side authentication and role checks, matching the tested service.","commit_links":["https://github.com/jathinchowdary08/keyed-text-watermarking/commit/46d67a0e1b92264dcfe361e81abd96886a53d126"]}
   ]
 }

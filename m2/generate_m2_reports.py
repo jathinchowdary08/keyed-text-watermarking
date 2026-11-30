@@ -247,8 +247,8 @@ def build_report():
              'include driver-controlled scheduler delays, and auto milliseconds are recorded '
              'monotonic attack compute time. Delta words means changed normalized-word '
              'positions, not character edits. A detector hit is not equivalent to a reviewed '
-             'meaning-preserving success. Quality codes: pending, or Y/Y (meaning/readability '
-             'both pass), or N for any failed quality criterion.'),
+             'meaning-preserving success. Quality codes: ' + ('' if REVIEW_DONE else 'pending, or ') +
+             'Y/Y (meaning/readability both pass), or N for any failed quality criterion.'),
         table([['ID','Attack variant','Req/rej','Sim s','Auto ms','Delta words','Goal','Quality'],
           *[[r['id'], ('query forge '+r['config'] if r['attack']=='query_forgery' else
                  'char '+r['variant'] if r['attack']=='removal_char' else

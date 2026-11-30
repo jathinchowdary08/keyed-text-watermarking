@@ -51,44 +51,56 @@
       "detector_goal_met": 1,
       "queries": 9,
       "rejections": 0,
-      "elapsed_simulated_seconds": 9
+      "elapsed_simulated_seconds": 9,
+      "verified_usable_successes": 1,
+      "verified_usable_success_rate": 0.1111111111111111
     },
     "removal_word_score_unlimited": {
       "attempts": 1,
       "detector_goal_met": 0,
       "queries": 5,
       "rejections": 0,
-      "elapsed_simulated_seconds": 5
+      "elapsed_simulated_seconds": 5,
+      "verified_usable_successes": 0,
+      "verified_usable_success_rate": 0.0
     },
     "removal_char_score_unlimited": {
       "attempts": 3,
       "detector_goal_met": 0,
       "queries": 3,
       "rejections": 0,
-      "elapsed_simulated_seconds": 3
+      "elapsed_simulated_seconds": 3,
+      "verified_usable_successes": 0,
+      "verified_usable_success_rate": 0.0
     },
     "query_forgery_A": {
       "attempts": 4,
       "detector_goal_met": 1,
       "queries": 6,
       "rejections": 0,
-      "elapsed_simulated_seconds": 6
+      "elapsed_simulated_seconds": 6,
+      "verified_usable_successes": 1,
+      "verified_usable_success_rate": 0.25
     },
     "query_forgery_B": {
       "attempts": 4,
       "detector_goal_met": 1,
       "queries": 6,
       "rejections": 0,
-      "elapsed_simulated_seconds": 18
+      "elapsed_simulated_seconds": 18,
+      "verified_usable_successes": 1,
+      "verified_usable_success_rate": 0.25
     },
     "query_forgery_C": {
       "attempts": 4,
       "detector_goal_met": 1,
       "queries": 6,
       "rejections": 0,
-      "elapsed_simulated_seconds": 18
+      "elapsed_simulated_seconds": 18,
+      "verified_usable_successes": 1,
+      "verified_usable_success_rate": 0.25
     }
   },
-  "review_status": "Independent blinded M2 attack quality checks NOT YET COMPLETED",
+  "review_status": "Completed by teammate; review date/identity attestations are supplied by team, not independently authenticated in code",
   "warning": "Detector-only successes are NOT proof of usable successful attacks."
 }
