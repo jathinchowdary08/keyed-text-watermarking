@@ -1,0 +1,3 @@
+private/
+results/state_*.sqlite*
+__pycache__/

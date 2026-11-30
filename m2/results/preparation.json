@@ -1,0 +1,2159 @@
+[
+  {
+    "config": "A",
+    "response_mode": "score",
+    "rate_limit_per_minute": 0,
+    "preparation_budget": 100,
+    "preparation_requests": 100,
+    "preparation_rejections": 0,
+    "preparation_elapsed_seconds": 100,
+    "learned_color_count": 100,
+    "demonstration": {
+      "word": "good",
+      "words_repeated": 32,
+      "status": 200,
+      "color_inferred": 1,
+      "score_visible": 1.0
+    },
+    "all_probe_rows": [
+      {
+        "word": "good",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "part",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "after",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "another",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "first",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "therefore",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "but",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "also",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "before",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "begin",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "exactly",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "found",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "little",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "make",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "possibly",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "since",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "thus",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "yet",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "accurate",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "additional",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "additionally",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "allow",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "almost",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "alter",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "although",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "amount",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "approach",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "basic",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "because",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "began",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "beyond",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "brief",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "carefully",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "cautiously",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "challenging",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "change",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "choose",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "clear",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "clearly",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "comparable",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "completely",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "concept",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "contain",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "correct",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "create",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "creates",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "demonstrate",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "demonstrates",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "details",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "difference",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "different",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "difficult",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "discover",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "discovered",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "distant",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "distinct",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "distinction",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "diverse",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "each",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "effect",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "employed",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "enough",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "entirely",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "especially",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "every",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "evident",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "example",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "examples",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "far",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "feasible",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "feeble",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "final",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "find",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "following",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "frequently",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "fundamental",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "furthermore",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "generally",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "genuine",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "gradually",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "hence",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "however",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "idea",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "impact",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "important",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "include",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "individual",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "individuals",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "information",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "initial",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "inquiry",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "inside",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "instance",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "instances",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "issue",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "large",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "last",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "likely",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "location",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "main",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      }
+    ]
+  },
+  {
+    "config": "B",
+    "response_mode": "score",
+    "rate_limit_per_minute": 20,
+    "preparation_budget": 100,
+    "preparation_requests": 100,
+    "preparation_rejections": 0,
+    "preparation_elapsed_seconds": 300,
+    "learned_color_count": 100,
+    "demonstration": {
+      "word": "good",
+      "words_repeated": 32,
+      "status": 200,
+      "color_inferred": 1,
+      "score_visible": 1.0
+    },
+    "all_probe_rows": [
+      {
+        "word": "good",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "part",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "after",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "another",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "first",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "therefore",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "but",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "also",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "before",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "begin",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "exactly",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "found",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "little",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "make",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "possibly",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "since",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "thus",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "yet",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "accurate",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "additional",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "additionally",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "allow",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "almost",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "alter",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "although",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "amount",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "approach",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "basic",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "because",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "began",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "beyond",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "brief",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "carefully",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "cautiously",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "challenging",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "change",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "choose",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "clear",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "clearly",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "comparable",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "completely",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "concept",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "contain",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "correct",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "create",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "creates",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "demonstrate",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "demonstrates",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "details",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "difference",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "different",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "difficult",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "discover",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "discovered",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "distant",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "distinct",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "distinction",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "diverse",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "each",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "effect",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "employed",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "enough",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "entirely",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "especially",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "every",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "evident",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "example",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "examples",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "far",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "feasible",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "feeble",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "final",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "find",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "following",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "frequently",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "fundamental",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "furthermore",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "generally",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "genuine",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "gradually",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "hence",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "however",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "idea",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "impact",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "important",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "include",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "individual",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "individuals",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "information",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "initial",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "inquiry",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "inside",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "instance",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "instances",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "issue",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "large",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "last",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "likely",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      },
+      {
+        "word": "location",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": 0.0
+      },
+      {
+        "word": "main",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": 1.0
+      }
+    ]
+  },
+  {
+    "config": "C",
+    "response_mode": "binary",
+    "rate_limit_per_minute": 20,
+    "preparation_budget": 100,
+    "preparation_requests": 100,
+    "preparation_rejections": 0,
+    "preparation_elapsed_seconds": 300,
+    "learned_color_count": 100,
+    "demonstration": {
+      "word": "good",
+      "words_repeated": 32,
+      "status": 200,
+      "color_inferred": 1,
+      "score_visible": null
+    },
+    "all_probe_rows": [
+      {
+        "word": "good",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "part",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "after",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "another",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "first",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "therefore",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "but",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "also",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "before",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "begin",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "exactly",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "found",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "little",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "make",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "possibly",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "since",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "thus",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "yet",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "accurate",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "additional",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "additionally",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "allow",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "almost",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "alter",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "although",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "amount",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "approach",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "basic",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "because",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "began",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "beyond",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "brief",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "carefully",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "cautiously",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "challenging",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "change",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "choose",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "clear",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "clearly",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "comparable",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "completely",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "concept",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "contain",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "correct",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "create",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "creates",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "demonstrate",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "demonstrates",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "details",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "difference",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "different",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "difficult",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "discover",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "discovered",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "distant",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "distinct",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "distinction",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "diverse",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "each",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "effect",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "employed",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "enough",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "entirely",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "especially",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "every",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "evident",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "example",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "examples",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "far",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "feasible",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "feeble",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "final",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "find",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "following",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "frequently",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "fundamental",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "furthermore",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "generally",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "genuine",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "gradually",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "hence",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "however",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "idea",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "impact",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "important",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "include",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "individual",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "individuals",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "information",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "initial",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "inquiry",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "inside",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "instance",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "instances",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "issue",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "large",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "last",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "likely",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      },
+      {
+        "word": "location",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 0,
+        "score_visible": null
+      },
+      {
+        "word": "main",
+        "words_repeated": 32,
+        "status": 200,
+        "color_inferred": 1,
+        "score_visible": null
+      }
+    ]
+  }
+]

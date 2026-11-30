@@ -1,0 +1,20 @@
+{
+  "A": {
+    "audit_metadata_entries": 107,
+    "binary_logs_expose_no_score": true,
+    "rate_limited_rejections": 0,
+    "logged_text_retained": false
+  },
+  "B": {
+    "audit_metadata_entries": 107,
+    "binary_logs_expose_no_score": true,
+    "rate_limited_rejections": 0,
+    "logged_text_retained": false
+  },
+  "C": {
+    "audit_metadata_entries": 107,
+    "binary_logs_expose_no_score": true,
+    "rate_limited_rejections": 0,
+    "logged_text_retained": false
+  }
+}

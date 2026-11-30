@@ -1,0 +1,8 @@
+{
+  "label": "synthetic demonstration: excluded from prose success rates",
+  "original": "We made a good plan and used a simple method to show a result.",
+  "edited": "We made a good plan and used a simple method to show a result.",
+  "start_score": 0.7857142857142857,
+  "final_score": 0.7857142857142857,
+  "flagged": true
+}
