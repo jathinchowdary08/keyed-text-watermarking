@@ -318,10 +318,11 @@ def build_memo():
                '(100 preparation requests and 6 editing queries/configuration). ' +
                ('Independent attack quality assessments are not yet complete; these are not verified usable successes. ' if not REVIEW_DONE else f'Quality reviews were completed; {VERIFIED_TOTAL} attack variants passed the detector goal and both quality checks. ') + 'Repeating one word 32 times revealed its color under both score and decision-only APIs, limiting score hiding as a defense.'),
           h('Access control and authorized uses'),
-          para('Issue unique short-lived credentials only to accountable, consenting submitters; use a '
-               'submitter role for detection and a separate auditor role for reviewable request metadata. '
-               'Require documented authorization to send third-party text. Implement the server-side '
-               'permissions tested by the local prototype; never rely on client interface restrictions. '
+          para('Issue unique short-lived credentials only to accountable, consenting submitters; keep '
+               'separate least-privilege roles: submitter (detection only), auditor (read-only request '
+               'metadata) and admin (service operations). '
+               'Require documented authorization to send third-party text. Enforce server-side '
+               'authentication and role checks, as tested by the local prototype; never rely on client interface restrictions. '
                'Cap detection requests per account (prototype: 20/minute), monitor multiple-account '
                'evasion, disable query access following abuse, and recognize that rate limiting mostly '
                'raises attacker time. Do not expose key material or word-level coloring via public APIs.'),
